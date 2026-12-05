@@ -1,14 +1,6 @@
-# AI Agent House
+# AI Project Template
 
-A virtual universe where every user owns a **House** of **Rooms**. Each Room is a working environment with specialized AI agents, tools, knowledge and interactive components, not just a chat window.
-
-> **Status: planning.** The product, architecture and workflow are documented. There is no application code yet. The next step is the `project-scaffold` change.
-
-## What it is
-
-AI Agent House is not a chatbot with many agents. It is an extensible environment where agents and people work through specialized experiences. An agent can open a chessboard, run code, show a browser, analyze audio or present research, all inside a Room.
-
-A Room is shown as a 3D space (a stylized, toy-like office) where agents sit at desks, work on screens and present on a wall display. The 3D scene is presentation only: the product works from the same state without it.
+Template to start using in projects we want to build.
 
 ## Core concepts
 
